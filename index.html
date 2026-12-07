@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+
+        <h1>Quiz Application</h1>
+
+        <!-- Start Screen -->
+        <div id="start-screen">
+            <p>Test your knowledge with this fun quiz!</p>
+            <p>Number of Questions: 5</p>
+            <p>Time: 15 seconds per question</p>
+            <button onclick="startQuiz()">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="hidden">
+
+            <div class="quiz-header">
+                <span id="question-number"></span>
+                <span>Time: <span id="time">15</span>s</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <h2 id="question"></h2>
+
+            <div id="options"></div>
+
+            <p id="feedback"></p>
+
+            <button id="next-btn" class="hidden"
+                onclick="nextQuestion()">Next Question</button>
+
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="hidden">
+            <h2>Quiz Completed!</h2>
+            <p id="score"></p>
+            <p id="message"></p>
+            <button onclick="restartQuiz()">Restart Quiz</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
