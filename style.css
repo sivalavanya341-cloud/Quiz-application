@@ -1,0 +1,154 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.quiz-container {
+    background: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #5b4bc4;
+    margin-bottom: 25px;
+}
+
+#start-screen,
+#result-screen {
+    text-align: center;
+}
+
+#start-screen p {
+    margin: 15px 0;
+    color: #555;
+}
+
+button {
+    background: #5b4bc4;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #4335a5;
+}
+
+#start-screen button,
+#result-screen button,
+#next-btn {
+    width: 100%;
+}
+
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #555;
+}
+
+.progress-bar {
+    background: #eee;
+    height: 8px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+#progress {
+    background: #5b4bc4;
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s;
+}
+
+#question {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: #f1f1f1;
+    color: #222;
+    margin-bottom: 12px;
+    border: 2px solid transparent;
+}
+
+.option:hover:not(:disabled) {
+    background: #e5e0ff;
+}
+
+.option.correct {
+    background: #d4edda;
+    border-color: #28a745;
+}
+
+.option.wrong {
+    background: #f8d7da;
+    border-color: #dc3545;
+}
+
+.option:disabled {
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+#feedback {
+    margin: 15px 0;
+    font-weight: bold;
+    min-height: 22px;
+}
+
+#next-btn {
+    margin-top: 10px;
+}
+
+#result-screen h2 {
+    color: #5b4bc4;
+    margin-bottom: 15px;
+}
+
+#result-screen p {
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    .quiz-container {
+        padding: 20px;
+    }
+
+    #question {
+        font-size: 18px;
+    }
+}
